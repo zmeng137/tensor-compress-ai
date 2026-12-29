@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+
+# Model weights, factor caches and checkpoints (large, regenerable)
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.gguf
+cache/
+checkpoints/
+hf_cache/
+wandb/
+
+# Logs and scratch
+*.log
+nohup.out
+*.tmp
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+.claude/settings.local.json
